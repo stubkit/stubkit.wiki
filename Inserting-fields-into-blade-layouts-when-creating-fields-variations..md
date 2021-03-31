@@ -1,4 +1,12 @@
-instead of just `return Fields::render($fields)`
+instead of just retuning the compiled field views
+
+```php
+'edit' => function($fields) {
+
+    return Fields::render('edit', $fields);
+
+}
+```
 
 you can render and then pass the output to a view:
 
