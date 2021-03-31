@@ -19,6 +19,11 @@ you can render and then pass the output to a view:
 },
 ```
 
+in this example we added a view to 
+```
+/resources/views/vendor/stubkit/edit.blade.php
+```
+
 and then just output `{{ $fields }}` where you want.
 
 Note: `$fields` is an class that automatically converts to a string in `{{ }}`
