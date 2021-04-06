@@ -1,1 +1,1 @@
-<img src="https://picsum.photos/536/354" width="100%">
+stubkit.com
